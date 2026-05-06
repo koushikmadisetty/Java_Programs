@@ -5,6 +5,6 @@ class Example2
 		if(false)
 			System.out.println("stmt1");
 			System.out.println("stmt2");
-			System.out.println("stmt3");//stmt2 and stmt3
+			System.out.println("stmt3");
 	}
 }
